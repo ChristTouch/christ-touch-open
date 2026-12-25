@@ -1,0 +1,10 @@
+{
+  "name": "christ-touch-open",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Dependency-free TypeScript tools for simulating business workflows and estimating automation ROI.",
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=24" },
+  "scripts": { "test": "node --test tests/*.test.ts", "example": "node examples/basic.ts" }
+}
